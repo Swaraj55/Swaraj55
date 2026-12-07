@@ -109,13 +109,27 @@ flowchart LR
 ### 📊 GitHub activity
 
 <div align="center">
-  <img height="165" src="https://streak-stats.demolab.com/?user=Swaraj55&hide_border=true&background=0E1116&stroke=B9F23C&ring=B9F23C&fire=B9F23C&currStreakLabel=B9F23C&sideLabels=E6E8EB&dates=8B9199&currStreakNum=E6E8EB&sideNums=E6E8EB" alt="GitHub streak"/>
+  <img width="49%" src="https://raw.githubusercontent.com/Swaraj55/Swaraj55/output/stats.svg" alt="GitHub stats for the last 12 months"/>
+  <img width="49%" src="https://raw.githubusercontent.com/Swaraj55/Swaraj55/output/languages.svg" alt="Top languages in my public repos"/>
+</div>
 
+<div align="center">
+  <img width="99%" src="https://raw.githubusercontent.com/Swaraj55/Swaraj55/output/heatmap.svg" alt="Contribution calendar for the last 12 months"/>
+</div>
+
+<div align="center">
+  <img width="49%" src="https://raw.githubusercontent.com/Swaraj55/Swaraj55/output/weekdays.svg" alt="Contributions by weekday"/>
+  <img width="49%" src="https://streak-stats.demolab.com/?user=Swaraj55&hide_border=true&background=0E1116&stroke=B9F23C&ring=B9F23C&fire=B9F23C&currStreakLabel=B9F23C&sideLabels=E6E8EB&dates=8B9199&currStreakNum=E6E8EB&sideNums=E6E8EB&border_radius=12" alt="GitHub streak"/>
+</div>
+
+<div align="center">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Swaraj55/Swaraj55/output/snake-dark.svg"/>
     <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Swaraj55/Swaraj55/output/snake-light.svg"/>
     <img src="https://raw.githubusercontent.com/Swaraj55/Swaraj55/output/snake-dark.svg" alt="A snake eating my contribution graph"/>
   </picture>
+
+  <sub>Cards are drawn by my own GitHub Action and refresh every 12 hours.</sub>
 </div>
 
 ---
